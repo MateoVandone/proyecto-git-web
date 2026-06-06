@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bibliotecas, Frameworks, API e IA</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:20px auto;
+}
+
+section{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+h2{
+    color:#1e3a8a;
+    margin-bottom:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#1e3a8a;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+}
+
+pre{
+    background:#272822;
+    color:#f8f8f2;
+    padding:15px;
+    border-radius:5px;
+    overflow-x:auto;
+    margin-top:10px;
+}
+
+footer{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Bibliotecas, Frameworks, API e Inteligencia Artificial</h1>
+    <p>Trabajo Práctico - Desarrollo de Software</p>
+</header>
+
+<div class="container">
+
+<section>
+    <h2>¿Qué son las Bibliotecas, Frameworks y APIs?</h2>
+
+    <table>
+        <tr>
+            <th>Característica</th>
+            <th>Biblioteca</th>
+            <th>Framework</th>
+            <th>API</th>
+        </tr>
+
+        <tr>
+            <td>¿Qué es?</td>
+            <td>Conjunto de funciones reutilizables para tareas específicas.</td>
+            <td>Estructura completa para desarrollar aplicaciones.</td>
+            <td>Conjunto de reglas para que dos sistemas se comuniquen.</td>
+        </tr>
+
+        <tr>
+            <td>Control</td>
+            <td>El programador decide cuándo utilizarla.</td>
+            <td>El framework controla gran parte del flujo.</td>
+            <td>Permite intercambio de información.</td>
+        </tr>
+
+        <tr>
+            <td>Flexibilidad</td>
+            <td>Alta.</td>
+            <td>Media.</td>
+            <td>Variable.</td>
+        </tr>
+
+        <tr>
+            <td>Ejemplos</td>
+            <td>jQuery, Lodash.</td>
+            <td>React, Angular, Spring Boot.</td>
+            <td>Google Maps API, Mercado Pago API.</td>
+        </tr>
+
+        <tr>
+            <td>Uso Principal</td>
+            <td>Resolver tareas específicas.</td>
+            <td>Crear aplicaciones completas.</td>
+            <td>Conectar sistemas y compartir datos.</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Ejemplos en JavaScript</h2>
+
+    <h3>Biblioteca: jQuery</h3>
+<pre>
+$("#boton").click(function(){
+    alert("Hola Mundo");
+});
+</pre>
+
+    <p>Permite manipular elementos HTML de manera sencilla.</p>
+
+    <br>
+
+    <h3>Framework: React</h3>
+<pre>
+function App() {
+   return &lt;h1&gt;Hola Mundo&lt;/h1&gt;;
+}
+</pre>
+
+    <p>React permite crear interfaces mediante componentes reutilizables.</p>
+
+    <br>
+
+    <h3>API: OpenWeather</h3>
+<pre>
+fetch("https://api.openweathermap.org/data/2.5/weather?q=Buenos Aires&appid=API_KEY")
+.then(response => response.json())
+.then(data => console.log(data));
+</pre>
+
+    <p>Obtiene información del clima desde un servicio externo.</p>
+
+</section>
+
+<section>
+    <h2>Ejemplos en Java</h2>
+
+    <h3>Biblioteca</h3>
+<pre>
+String texto = "Hola";
+boolean vacio = texto.isEmpty();
+</pre>
+
+    <p>Uso de métodos disponibles en bibliotecas de Java.</p>
+
+    <br>
+
+    <h3>Framework: Spring Boot</h3>
+<pre>
+@RestController
+public class HolaController {
+
+   @GetMapping("/hola")
+   public String saludar() {
+      return "Hola Mundo";
+   }
+}
+</pre>
+
+    <p>Permite crear aplicaciones web y APIs de forma rápida.</p>
+
+    <br>
+
+    <h3>API de Java</h3>
+<pre>
+LocalDate fecha = LocalDate.now();
+System.out.println(fecha);
+</pre>
+
+    <p>Uso de la API de fechas incluida en Java.</p>
+
+</section>
+
+<section>
+    <h2>Inteligencia Artificial para el Desarrollo</h2>
+
+    <h3>Claude AI</h3>
+
+    <p>
+        Claude AI es una inteligencia artificial conversacional utilizada para
+        programación, análisis de información, generación de código y asistencia
+        en tareas de desarrollo de software.
+    </p>
+
+    <br>
+
+    <h3>¿Quién la creó?</h3>
+
+    <p>
+        Fue creada por Anthropic, una empresa fundada en 2021 por ex investigadores
+        de OpenAI.
+    </p>
+
+    <br>
+
+    <h3>¿Qué es Claude Code?</h3>
+
+    <p>
+        Claude Code es una herramienta que permite utilizar la inteligencia artificial
+        directamente desde la terminal para programar, corregir errores y generar código.
+    </p>
+
+    <br>
+
+    <h3>Ciclo de uso</h3>
+
+    <ol>
+        <li>El desarrollador describe una tarea.</li>
+        <li>La IA analiza el requerimiento.</li>
+        <li>Genera o modifica código.</li>
+        <li>Se realizan pruebas.</li>
+        <li>Se valida el resultado final.</li>
+    </ol>
+
+    <br>
+
+    <h3>¿Cómo se utiliza?</h3>
+
+    <ul>
+        <li>Generar código.</li>
+        <li>Corregir errores.</li>
+        <li>Crear documentación.</li>
+        <li>Explicar programas existentes.</li>
+        <li>Automatizar tareas repetitivas.</li>
+    </ul>
+
+    <br>
+
+    <h3>¿Cómo se instala?</h3>
+
+<pre>
+Windows (PowerShell)
+
+irm https://claude.ai/install.ps1 | iex
+</pre>
+
+<pre>
+Linux / MacOS
+
+curl -fsSL https://claude.ai/install.sh | bash
+</pre>
+
+<pre>
+Iniciar Claude
+
+claude
+</pre>
+
+</section>
+
+<section>
+    <h2>Conclusión</h2>
+
+    <p>
+        Las bibliotecas, los frameworks y las APIs son herramientas fundamentales
+        en el desarrollo de software. Cada una cumple una función diferente:
+        las bibliotecas ayudan a resolver tareas específicas, los frameworks
+        proporcionan una estructura de trabajo y las APIs permiten la comunicación
+        entre sistemas. Además las inteligencias artificiales como Claude AI
+        facilitan el desarrollo al ayudar a generar código, detectar errores y
+        mejorar la productividad de los programadores.
+    </p>
+
+</section>
+
+</div>
+
+<footer>
+    <p>Trabajo Práctico - Bibliotecas, Frameworks, API e Inteligencia Artificial</p>
+</footer>
+
+</body>
+</html>
